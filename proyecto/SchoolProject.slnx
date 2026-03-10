@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="School.API/School.API.csproj" />
+  <Project Path="School.Domain/School.Domain.csproj" />
+  <Project Path="School.Infrastructure/School.Infrastructure.csproj" />
+</Solution>

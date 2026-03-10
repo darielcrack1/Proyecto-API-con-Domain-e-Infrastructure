@@ -1,0 +1,11 @@
+C:\Users\darie\OneDrive\Documentos\GitHub\proyecto\School.Domain\bin\Debug\net10.0\School.Domain.deps.json
+C:\Users\darie\OneDrive\Documentos\GitHub\proyecto\School.Domain\bin\Debug\net10.0\School.Domain.dll
+C:\Users\darie\OneDrive\Documentos\GitHub\proyecto\School.Domain\bin\Debug\net10.0\School.Domain.pdb
+C:\Users\darie\OneDrive\Documentos\GitHub\proyecto\School.Domain\obj\Debug\net10.0\School.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\darie\OneDrive\Documentos\GitHub\proyecto\School.Domain\obj\Debug\net10.0\School.Domain.AssemblyInfoInputs.cache
+C:\Users\darie\OneDrive\Documentos\GitHub\proyecto\School.Domain\obj\Debug\net10.0\School.Domain.AssemblyInfo.cs
+C:\Users\darie\OneDrive\Documentos\GitHub\proyecto\School.Domain\obj\Debug\net10.0\School.Domain.csproj.CoreCompileInputs.cache
+C:\Users\darie\OneDrive\Documentos\GitHub\proyecto\School.Domain\obj\Debug\net10.0\School.Domain.dll
+C:\Users\darie\OneDrive\Documentos\GitHub\proyecto\School.Domain\obj\Debug\net10.0\refint\School.Domain.dll
+C:\Users\darie\OneDrive\Documentos\GitHub\proyecto\School.Domain\obj\Debug\net10.0\School.Domain.pdb
+C:\Users\darie\OneDrive\Documentos\GitHub\proyecto\School.Domain\obj\Debug\net10.0\ref\School.Domain.dll
